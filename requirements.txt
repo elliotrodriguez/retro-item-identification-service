@@ -1,0 +1,8 @@
+opencv-python
+requests
+pydantic
+rich
+click
+Pillow
+pyzbar
+chromadb

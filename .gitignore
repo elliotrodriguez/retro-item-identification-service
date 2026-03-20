@@ -1,0 +1,5 @@
+*.code-workspace
+/results
+/photos
+/.venv
+/__pycache__
