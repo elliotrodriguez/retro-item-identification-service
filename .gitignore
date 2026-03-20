@@ -4,3 +4,4 @@
 /.venv
 /__pycache__
 /game_db
+game_db/chroma.sqlite3
